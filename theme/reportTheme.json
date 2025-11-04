@@ -1,0 +1,44 @@
+{
+  "name": "Minimal Pro \u2014 HR",
+  "foreground": "#222222",
+  "background": "#FFFFFF",
+  "dataColors": [
+    "#6A5ACD",
+    "#16A085",
+    "#D35400",
+    "#C0392B",
+    "#2980B9",
+    "#8E44AD",
+    "#2ECC71",
+    "#F1C40F"
+  ],
+  "visualStyles": {
+    "*": {
+      "*": {
+        "general": [
+          {
+            "transparency": 0
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontSize": 12,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#222222"
+              }
+            },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    }
+  }
+}

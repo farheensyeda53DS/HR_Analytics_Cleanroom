@@ -1,0 +1,7 @@
+EmployeeID,Date,Status,HoursWorked,OverTimeHours,SickLeave
+1001,2025-01-05,Present,8,2,0
+1001,2025-01-06,Present,8,0,0
+1002,2025-01-05,Present,9,0,0
+1003,2025-01-05,Sick,0,0,1
+1004,2025-01-06,Present,8,1,0
+1005,2025-01-06,Present,8,0,0

@@ -1,0 +1,6 @@
+EmployeeID,FirstName,LastName,Gender,DOB,HireDate,Department,JobRole,Education,MaritalStatus,MonthlyIncome,OverTime,BusinessTravel,WorkLocation,ManagerID
+1001,Aisha,Khan,F,1992-04-12,2018-06-01,Sales,Sales Executive,Bachelors,Single,6800,Yes,Travel_Frequently,Karachi,2001
+1002,Omar,Ali,M,1988-09-25,2016-03-15,R&D,Data Scientist,Masters,Married,12000,No,Travel_Rarely,Lahore,2002
+1003,Sara,Ahmed,F,1995-01-19,2020-11-10,HR,HR Generalist,Bachelors,Single,5200,No,Non-Travel,Islamabad,2003
+1004,Bilal,Rehman,M,1990-07-02,2017-09-05,Finance,Financial Analyst,Masters,Married,9500,Yes,Travel_Rarely,Karachi,2004
+1005,Fatima,Iqbal,F,1993-12-30,2019-02-20,R&D,ML Engineer,Masters,Single,13500,Yes,Travel_Frequently,Lahore,2002
