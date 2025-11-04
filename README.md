@@ -33,3 +33,4 @@ Synthetic CSVs in `data/samples/`. Replace with your HR export by pointing `Data
 ## Open
 - Open the `.pbix` (if added later) in Power BI Desktop.
 - If using CSV/XLSX, place them in `./data/` and update data source paths.
+<img width="1536" height="1024" alt="ChatGPT Image Nov 4, 2025, 09_52_27 PM" src="https://github.com/user-attachments/assets/434b8ce1-46d4-4ea2-b791-bd946ed53506" />
